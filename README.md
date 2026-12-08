@@ -29,10 +29,13 @@
 
 ## Tools I use
 
-**ML & data:** Python, SQL, pandas, scikit-learn, TensorFlow, PyTorch, OpenCV, YOLO
-**LLMs & automation:** Gemini, Groq, Claude APIs, prompt engineering, n8n
-**Analytics:** Power BI (DAX), Tableau, Plotly
-**Apps & cloud:** Flask, Streamlit, React, TypeScript, Vercel, AWS, Docker
+- **ML & data:** Python, SQL, pandas, scikit-learn, TensorFlow, PyTorch, OpenCV, YOLO
+- **LLMs & automation:** Gemini, Groq and Claude APIs, prompt engineering, n8n
+- **Analytics:** Power BI (DAX), Tableau, Plotly
+- **Apps & cloud:** Flask, Streamlit, React, TypeScript, Vercel, AWS, Docker
 
 ## Certifications
-IBM Data Science Professional Certificate (Coursera) · Building Products with AI (Offenso TechSchool) · The AI Filmmaking Pipeline (Higgsfield)
+
+- IBM Data Science Professional Certificate (Coursera)
+- Building Products with AI workshop (Offenso TechSchool)
+- The AI Filmmaking Pipeline (Higgsfield)
